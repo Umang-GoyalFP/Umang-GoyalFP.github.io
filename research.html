@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Umang Goyal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/theme.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="index.html">Umang Goyal</a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a class="on" href="research.html">Publications</a>
+      <a href="projects.html">Projects</a>
+      <a href="updates.html">Updates</a>
+      <button class="toggle" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main class="narrow">
+    <h1 class="page-title">Publications</h1>
+    <p class="lede">Research on RL for language models and model efficiency. Also on
+      <a href="https://scholar.google.com/citations?user=3Ptm-YgAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+
+    <p class="label">Preprints</p>
+    <div class="entry">
+      <h3>CATPO: Critique-Augmented Tree Policy Optimization</h3>
+      <p class="authors">Ayush Singh, <span class="me">Umang Goyal</span>, Ankur Dahiya</p>
+      <p class="venue">arXiv preprint arXiv:2606.08346, 2026</p>
+      <div class="actions">
+        <details>
+          <summary>Abstract</summary>
+          <p class="abs">CATPO is a reinforcement learning with verifiable rewards (RLVR) algorithm that recovers
+            failed reasoning rollouts through critique-guided tree healing. A zero-cost tree informativeness score
+            F(T) serves as a proxy for gradient strength (Spearman ρ = 0.62), and weighted policy optimization
+            recovers training signal that is normally discarded. Critique healing restores a positive training
+            signal in 88.1% of failed trees, and CATPO improves macro accuracy by 4.8% over GRPO across four
+            mathematical reasoning benchmarks.</p>
+        </details>
+        <a href="https://arxiv.org/abs/2606.08346">[paper]</a>
+        <a href="https://github.com/vlgiitr/CATPO">[code]</a>
+      </div>
+    </div>
+
+    <p class="label">Accepted</p>
+    <div class="entry">
+      <h3>Natural Selection of LLMs via Pruning</h3>
+      <p class="authors">Ankur Dahiya, <span class="me">Umang Goyal</span></p>
+      <p class="venue">AAAI 2026 · Student Abstract Track</p>
+      <div class="actions">
+        <details>
+          <summary>Abstract</summary>
+          <p class="abs">A hybrid compression method for large language models that combines structured pruning
+            with genetic algorithms to search for pruning masks. On TinyLlama-1.1B, evolutionary search lowers
+            perplexity from 3381.26 under random pruning to 126.13, and retains critical weights better across
+            WikiText-2 and BoolQ.</p>
+        </details>
+        <a href="https://zenodo.org/records/20645565">[paper]</a>
+        <a href="https://github.com/vlgiitr/Genetic-Pruning">[code]</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 Umang Goyal</footer>
+</div>
+</body>
+</html>

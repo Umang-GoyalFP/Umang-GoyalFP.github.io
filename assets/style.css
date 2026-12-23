@@ -1,0 +1,132 @@
+/* Umang Goyal — personal site. Deep teal theme, light + dark. */
+:root {
+  --bg: #F7F8F6;
+  --surface: #FFFFFF;
+  --text: #1C2421;
+  --muted: #5B6662;
+  --faint: #8A9490;
+  --rule: #E2E6E3;
+  --accent: #0F766E;
+  --accent-soft: #E3F1EF;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+:root.dark {
+  --bg: #0F1513;
+  --surface: #151D1A;
+  --text: #E6ECE9;
+  --muted: #A3AFAA;
+  --faint: #76827D;
+  --rule: #24302C;
+  --accent: #2DD4BF;
+  --accent-soft: #123430;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.65;
+  transition: background .2s, color .2s;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+strong { font-weight: 600; }
+
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 28px; }
+.narrow { max-width: 720px; }
+
+/* ---- nav ---- */
+header.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 28px 0;
+}
+.brand { font-family: var(--serif); font-weight: 700; font-size: 19px; color: var(--text); }
+.brand:hover { text-decoration: none; }
+.links { display: flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 14.5px; }
+.links a { color: var(--text); padding: 6px 14px; border-radius: 999px; }
+.links a:hover { background: var(--accent-soft); text-decoration: none; }
+.links a.on { background: var(--accent); color: var(--bg); }
+.toggle {
+  margin-left: 10px; padding-left: 14px; border: 0; border-left: 1px solid var(--rule);
+  background: none; color: var(--muted); cursor: pointer; font-size: 17px; line-height: 1;
+}
+.toggle:hover { color: var(--accent); }
+
+/* ---- hero ---- */
+.hero { display: grid; grid-template-columns: 250px 1fr; gap: 44px; margin: 36px 0 20px; align-items: start; }
+.photo {
+  width: 250px; aspect-ratio: 4 / 5; border-radius: 18px;
+  background: linear-gradient(160deg, var(--accent-soft), var(--surface));
+  border: 1px dashed var(--faint);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--faint); font-family: var(--sans); font-size: 13px; text-align: center;
+  overflow: hidden;
+}
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+h1 { font-size: 44px; line-height: 1.1; margin: 0 0 10px; font-weight: 700; letter-spacing: -0.01em; }
+.tagline {
+  font-family: var(--sans); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--faint); margin: 0 0 22px;
+}
+.hero p { margin: 0 0 16px; }
+.social { font-family: var(--sans); font-size: 15px; margin-top: 22px; color: var(--muted); }
+.social a { margin: 0 2px; }
+.cv { display: inline-block; margin-top: 10px; font-family: var(--sans); font-size: 15px; color: var(--muted); }
+
+/* ---- sections ---- */
+section { margin: 56px 0; }
+h2 {
+  font-family: var(--serif); font-size: 26px; margin: 0 0 18px; font-weight: 700;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+}
+h2 .more { font-family: var(--sans); font-size: 14px; font-weight: 400; }
+.page-title { font-size: 44px; margin: 36px 0 8px; }
+.lede { font-family: var(--sans); color: var(--muted); font-size: 17px; margin: 0 0 40px; }
+.label {
+  font-family: var(--sans); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--faint); margin: 40px 0 6px;
+}
+
+/* news */
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 110px 1fr; gap: 18px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.news li:last-child { border-bottom: 1px solid var(--rule); }
+.date { font-family: var(--sans); font-size: 14px; color: var(--faint); padding-top: 3px; }
+
+/* publications / project entries */
+.entry { padding: 22px 0; border-top: 1px solid var(--rule); }
+.entry:last-child { border-bottom: 1px solid var(--rule); }
+.entry h3 { margin: 0 0 4px; font-size: 20px; line-height: 1.35; }
+.authors { margin: 0; color: var(--muted); font-size: 16.5px; }
+.authors .me { color: var(--text); font-weight: 600; }
+.venue { margin: 2px 0 0; font-family: var(--sans); font-size: 14.5px; color: var(--accent); font-style: normal; }
+.entry p { margin: 8px 0 0; }
+.actions { margin-top: 10px; font-family: var(--sans); font-size: 14.5px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+details summary { cursor: pointer; color: var(--muted); list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: "▸ "; }
+details[open] summary::before { content: "▾ "; }
+details .abs { margin: 10px 0 0; font-size: 16.5px; color: var(--muted); }
+.tags { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+.tag { font-family: var(--sans); font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.status { font-family: var(--sans); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+
+.edu { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.edu .sub { color: var(--muted); }
+
+footer { margin: 72px 0 40px; padding-top: 22px; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 13.5px; color: var(--faint); }
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .hero { grid-template-columns: 1fr; gap: 26px; }
+  .photo { width: 180px; }
+  h1, .page-title { font-size: 36px; }
+  header.nav { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .links { flex-wrap: wrap; margin-left: -14px; }
+  .news li { grid-template-columns: 1fr; gap: 2px; }
+}
