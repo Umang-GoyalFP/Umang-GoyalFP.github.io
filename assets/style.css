@@ -61,8 +61,6 @@ header.nav {
 .hero { display: grid; grid-template-columns: 250px 1fr; gap: 44px; margin: 36px 0 20px; align-items: start; }
 .photo {
   width: 250px; aspect-ratio: 4 / 5; border-radius: 18px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
   display: flex; align-items: center; justify-content: center;
   color: var(--faint); font-family: var(--sans); font-size: 13px; text-align: center;
   overflow: hidden;
