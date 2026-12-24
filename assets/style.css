@@ -1,25 +1,25 @@
-/* Umang Goyal — personal site. Deep teal theme, light + dark. */
+/* Umang Goyal — personal site. White + near-black, teal for links only. Light + dark. */
 :root {
-  --bg: #F7F8F6;
-  --surface: #FFFFFF;
-  --text: #1C2421;
-  --muted: #5B6662;
-  --faint: #8A9490;
-  --rule: #E2E6E3;
-  --accent: #0F766E;
-  --accent-soft: #E3F1EF;
+  --bg: #FFFFFF;
+  --surface: #F5F6F6;
+  --text: #16191A;
+  --muted: #555C5E;
+  --faint: #6F7679;
+  --rule: #E6E8E9;
+  --accent: #0B6B63;
+  --accent-soft: #F1F3F3;
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
 }
 :root.dark {
-  --bg: #0F1513;
-  --surface: #151D1A;
-  --text: #E6ECE9;
-  --muted: #A3AFAA;
-  --faint: #76827D;
-  --rule: #24302C;
-  --accent: #2DD4BF;
-  --accent-soft: #123430;
+  --bg: #111314;
+  --surface: #1A1D1F;
+  --text: #E8EAEB;
+  --muted: #A8AEB1;
+  --faint: #858C90;
+  --rule: #2A2E31;
+  --accent: #5CC4B8;
+  --accent-soft: #212527;
 }
 
 * { box-sizing: border-box; }
@@ -50,7 +50,7 @@ header.nav {
 .links { display: flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 14.5px; }
 .links a { color: var(--text); padding: 6px 14px; border-radius: 999px; }
 .links a:hover { background: var(--accent-soft); text-decoration: none; }
-.links a.on { background: var(--accent); color: var(--bg); }
+.links a.on { background: var(--text); color: var(--bg); }
 .toggle {
   margin-left: 10px; padding-left: 14px; border: 0; border-left: 1px solid var(--rule);
   background: none; color: var(--muted); cursor: pointer; font-size: 17px; line-height: 1;
@@ -61,7 +61,7 @@ header.nav {
 .hero { display: grid; grid-template-columns: 250px 1fr; gap: 44px; margin: 36px 0 20px; align-items: start; }
 .photo {
   width: 250px; aspect-ratio: 4 / 5; border-radius: 18px;
-  background: linear-gradient(160deg, var(--accent-soft), var(--surface));
+  background: var(--surface);
   border: 1px dashed var(--faint);
   display: flex; align-items: center; justify-content: center;
   color: var(--faint); font-family: var(--sans); font-size: 13px; text-align: center;
@@ -104,7 +104,7 @@ h2 .more { font-family: var(--sans); font-size: 14px; font-weight: 400; }
 .entry h3 { margin: 0 0 4px; font-size: 20px; line-height: 1.35; }
 .authors { margin: 0; color: var(--muted); font-size: 16.5px; }
 .authors .me { color: var(--text); font-weight: 600; }
-.venue { margin: 2px 0 0; font-family: var(--sans); font-size: 14.5px; color: var(--accent); font-style: normal; }
+.venue { margin: 2px 0 0; font-family: var(--sans); font-size: 14.5px; color: var(--muted); font-style: normal; }
 .entry p { margin: 8px 0 0; }
 .actions { margin-top: 10px; font-family: var(--sans); font-size: 14.5px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
 details summary { cursor: pointer; color: var(--muted); list-style: none; }
@@ -113,8 +113,8 @@ details summary::before { content: "▸ "; }
 details[open] summary::before { content: "▾ "; }
 details .abs { margin: 10px 0 0; font-size: 16.5px; color: var(--muted); }
 .tags { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
-.tag { font-family: var(--sans); font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
-.status { font-family: var(--sans); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.tag { font-family: var(--sans); font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--muted); }
+.status { font-family: var(--sans); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
 
 .edu { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .edu .sub { color: var(--muted); }
