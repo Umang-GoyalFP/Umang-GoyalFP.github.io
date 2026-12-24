@@ -62,7 +62,7 @@ header.nav {
 .photo {
   width: 250px; aspect-ratio: 4 / 5; border-radius: 18px;
   background: var(--surface);
-  border: 1px dashed var(--faint);
+  border: 1px solid var(--rule);
   display: flex; align-items: center; justify-content: center;
   color: var(--faint); font-family: var(--sans); font-size: 13px; text-align: center;
   overflow: hidden;
